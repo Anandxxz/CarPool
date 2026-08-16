@@ -1,2 +1,2 @@
 # CarPool
-A smart carpooling mobile application for students.
+A Smart CarPooling mobile Application .
